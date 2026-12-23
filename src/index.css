@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  color: #101828;
+  background: #f6f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --paper: #f6f8fc;
+  --ink: #101828;
+  --muted: #5f6b7a;
+  --green: #365acb;
+  --deep: #111b31;
+  --orange: #35bfae;
+  --line: #dce4ef;
+  --display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --serif: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --mono: 'DM Mono', Consolas, monospace;
+
+  font-optical-sizing: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 0;
+  width: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+
+body {
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+}
+
+body,
+button,
+a {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #365acb;
+  outline-offset: 4px;
+}
+
+::selection {
+  background: #e2eafe;
+  color: #101828;
+}
