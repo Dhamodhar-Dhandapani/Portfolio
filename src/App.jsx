@@ -187,7 +187,7 @@ function App() {
               <div className="passport-photo-frame">
                 <img
                   className="passport-photo"
-                  src="/passport-photo.png"
+                  src={`${import.meta.env.BASE_URL}passport-photo.png`}
                   alt="Dhamodhar D"
                   onError={(event) => {
                     event.currentTarget.onerror = null
@@ -390,7 +390,7 @@ function App() {
         <div className="footer-links">
           <a href="https://github.com/Dhamodhar-Dhandapani" target="_blank" rel="noreferrer">GitHub <ArrowIcon diagonal /></a>
           <a href="https://www.linkedin.com/in/dhamodhar-d-5a758425b/" target="_blank" rel="noreferrer">LinkedIn <ArrowIcon diagonal /></a>
-          <a href="/resume.pdf" download="Dhamodhar-D-Resume.pdf">Resume <DownloadIcon /></a>
+          <a href={`${import.meta.env.BASE_URL}resume.pdf`} download="Dhamodhar-D-Resume.pdf">Resume <DownloadIcon /></a>
         </div>
         <span className="copyright">© {new Date().getFullYear()} Dhamodhar D</span>
       </footer>
