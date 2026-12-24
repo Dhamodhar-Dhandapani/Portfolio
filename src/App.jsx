@@ -161,7 +161,7 @@ function App() {
               <a className="button button-dark" href="#projects">
                 Explore my work <ArrowIcon />
               </a>
-              <a className="button button-light" href="/resume.pdf" download="Dhamodhar-D-Resume.pdf">
+              <a className="button button-light" href={`${import.meta.env.BASE_URL}resume.pdf`} download="Dhamodhar-D-Resume.pdf">
                 <DownloadIcon /> Download resume
               </a>
             </div>
